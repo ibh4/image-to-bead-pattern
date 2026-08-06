@@ -15,6 +15,8 @@
 </p>
 
 ---
+<img width="1672" height="941" alt="ChatGPT Image 2026年8月6日 11_52_28" src="https://github.com/user-attachments/assets/4f92bf68-fcd6-4671-b1ef-c2717ceb9d0c" />
+<img width="1768" height="851" alt="企业微信截图_17859936257148" src="https://github.com/user-attachments/assets/9265c65e-1b5c-4086-82bb-229ff203db11" />
 
 ## 0. 项目一句话
 
